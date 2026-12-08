@@ -190,6 +190,7 @@ page = st.sidebar.radio(
         "🏪 Sellers",
         "🚚 Delivery & Reviews",
         "💡 Business Insights"
+        "🤖 AI Data Analyst"
     ]
 )
 
@@ -1895,6 +1896,15 @@ elif page == "💡 Business Insights":
             f"with a late-delivery rate of "
             f"**{priority_state['late_rate']:.1f}%**."
         )
+    # =====================================================
+# AI DATA ANALYST
+# =====================================================
+
+    elif page == "🤖 AI Data Analyst":
+
+        from chatbot import render_chatbot
+
+        render_chatbot()
 
     st.markdown("---")
 

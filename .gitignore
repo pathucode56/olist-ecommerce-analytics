@@ -33,3 +33,6 @@ Thumbs.db
 
 # Local backup files
 dashboard/dashboard_data copy.py
+
+.streamlit/secrets.toml
+.env
